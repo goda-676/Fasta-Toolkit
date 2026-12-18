@@ -1,0 +1,74 @@
+================================================================
+FASTA SEQUENCE QUALITY AND STATISTICS REPORT
+================================================================
+Input file     : data/sample_messy.fasta
+Mode           : strict (records with errors are rejected)
+
+1. FILE SUMMARY
+----------------------------------------------------------------
+Records in file   : 7
+Analyzed          : 4
+Rejected          : 3
+Records w/ errors : 3
+Total bases       : 36
+Mean length       : 9.00
+Overall GC (%)    : 50.00
+Longest record    : lower1 [#2] (12 bp)
+Shortest record   : good1 [#1], good1 [#5], record_6 [#6] (8 bp)
+
+2. QUALITY CHECK
+----------------------------------------------------------------
+[FILE] 1 line(s) of sequence data before the first '>' header were ignored (first one at line 1).
+
+Record #2 'lower1': OK
+    INFO    LOWERCASE: converted 8 lowercase base(s) to uppercase
+    INFO    WHITESPACE: removed 3 whitespace character(s) inside the sequence
+Record #3 'bad_chars': INVALID  -> REJECTED, not analyzed
+    ERROR   INVALID_CHARS: 3 invalid character(s): 'X' x2 (position 4, 5); '1' x1 (position 7)
+Record #4 'empty_record': INVALID  -> REJECTED, not analyzed
+    ERROR   EMPTY_SEQUENCE: sequence is empty (no bases after cleaning)
+Record #5 'good1': WARNING
+    WARNING DUPLICATE_ID: id 'good1' already used by record #1
+Record #6 'record_6': WARNING
+    WARNING MISSING_ID: header has no identifier; using 'record_6'
+Record #7 'iupac': INVALID  -> REJECTED, not analyzed
+    ERROR   INVALID_CHARS: 2 invalid character(s): 'R' x1 (position 4); 'Y' x1 (position 5). IUPAC ambiguity codes other than N are not supported
+
+3. PER-RECORD STATISTICS
+----------------------------------------------------------------
+>good1  (record #1)
+  Description      : normal record
+  Length           : 8
+  Base counts      : A=2  C=2  G=2  T=2  N=0  other=0
+  GC content (%)   : 50.00
+  N content (%)    : 0.00
+  Complement       : TACGTACG
+  Rev. complement  : GCATGCAT
+
+>lower1  (record #2)
+  Description      : lowercase and spaces
+  Length           : 12
+  Base counts      : A=2  C=2  G=4  T=4  N=0  other=0
+  GC content (%)   : 50.00
+  N content (%)    : 0.00
+  Complement       : TACGTACGCCAA
+  Rev. complement  : AACCGCATGCAT
+
+>good1  (record #5)  [WARNING]
+  Description      : duplicate id
+  Length           : 8
+  Base counts      : A=2  C=2  G=2  T=2  N=0  other=0
+  GC content (%)   : 50.00
+  N content (%)    : 0.00
+  Complement       : GGCCTTAA
+  Rev. complement  : AATTCCGG
+
+>record_6  (record #6)  [WARNING]
+  Length           : 8
+  Base counts      : A=2  C=2  G=2  T=2  N=0  other=0
+  GC content (%)   : 50.00
+  N content (%)    : 0.00
+  Complement       : TGCATGCA
+  Rev. complement  : ACGTACGT
+
+================================================================

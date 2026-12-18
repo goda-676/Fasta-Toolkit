@@ -1,0 +1,9 @@
+>seq1 Short demo sequence
+ATGCGTAC
+>seq2 Contains ambiguous N bases
+ATGNNCGTAA
+>seq3 GC-rich multi-line record
+GGCCGGCC
+GGCCAT
+>seq4 Longest record with two EcoRI sites (GAATTC)
+TTGAATTCAAGATGAATTCCATGG

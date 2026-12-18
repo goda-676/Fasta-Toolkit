@@ -1,0 +1,5 @@
+record,id,status,analyzed,length,A,C,G,T,N,other,gc_percent,n_percent,motif,motif_forward_count,motif_forward_positions,motif_reverse_count,motif_reverse_positions,complement,reverse_complement,issues
+1,seq1,OK,yes,8,2,2,2,2,0,0,50.00,0.00,GAATTC,0,,0,,TACGCATG,GTACGCAT,
+2,seq2,OK,yes,10,3,1,2,2,2,0,30.00,20.00,GAATTC,0,,0,,TACNNGCATT,TTACGNNCAT,
+3,seq3,OK,yes,14,1,6,6,1,0,0,85.71,0.00,GAATTC,0,,0,,CCGGCCGGCCGGTA,ATGGCCGGCCGGCC,
+4,seq4,OK,yes,24,8,3,5,8,0,0,33.33,0.00,GAATTC,2,2;13,2,2;13,AACTTAAGTTCTACTTAAGGTACC,CCATGGAATTCATCTTGAATTCAA,

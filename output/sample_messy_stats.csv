@@ -1,0 +1,8 @@
+record,id,status,analyzed,length,A,C,G,T,N,other,gc_percent,n_percent,motif,motif_forward_count,motif_forward_positions,motif_reverse_count,motif_reverse_positions,complement,reverse_complement,issues
+1,good1,OK,yes,8,2,2,2,2,0,0,50.00,0.00,,,,,,TACGTACG,GCATGCAT,
+2,lower1,OK,yes,12,2,2,4,4,0,0,50.00,0.00,,,,,,TACGTACGCCAA,AACCGCATGCAT,
+3,bad_chars,INVALID,no,,,,,,,,,,,,,,,,,"INVALID_CHARS: 3 invalid character(s): 'X' x2 (position 4, 5); '1' x1 (position 7)"
+4,empty_record,INVALID,no,,,,,,,,,,,,,,,,,EMPTY_SEQUENCE: sequence is empty (no bases after cleaning)
+5,good1,WARNING,yes,8,2,2,2,2,0,0,50.00,0.00,,,,,,GGCCTTAA,AATTCCGG,DUPLICATE_ID: id 'good1' already used by record #1
+6,record_6,WARNING,yes,8,2,2,2,2,0,0,50.00,0.00,,,,,,TGCATGCA,ACGTACGT,MISSING_ID: header has no identifier; using 'record_6'
+7,iupac,INVALID,no,,,,,,,,,,,,,,,,,INVALID_CHARS: 2 invalid character(s): 'R' x1 (position 4); 'Y' x1 (position 5). IUPAC ambiguity codes other than N are not supported

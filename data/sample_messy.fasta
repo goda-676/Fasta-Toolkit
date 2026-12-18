@@ -1,0 +1,15 @@
+ACGT stray line before any header
+>good1 normal record
+ATGCATGC
+>lower1 lowercase and spaces
+atgc atgc
+  GGTT
+>bad_chars has invalid characters
+ATGXXC1GTA
+>empty_record nothing below this header
+>good1 duplicate id
+CCGGAATT
+>
+ACGTACGT
+>iupac uses an ambiguity code
+ACGRYT

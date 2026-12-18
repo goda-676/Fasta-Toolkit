@@ -1,0 +1,72 @@
+================================================================
+FASTA SEQUENCE QUALITY AND STATISTICS REPORT
+================================================================
+Input file     : data/sample_valid.fasta
+Mode           : strict (records with errors are rejected)
+Motif searched : GAATTC  (reverse complement: GAATTC)
+
+1. FILE SUMMARY
+----------------------------------------------------------------
+Records in file   : 4
+Analyzed          : 4
+Rejected          : 0
+Records w/ errors : 0
+Total bases       : 56
+Mean length       : 14.00
+Overall GC (%)    : 48.21
+Longest record    : seq4 [#4] (24 bp)
+Shortest record   : seq1 [#1] (8 bp)
+
+2. QUALITY CHECK
+----------------------------------------------------------------
+No issues found.
+
+3. PER-RECORD STATISTICS
+----------------------------------------------------------------
+>seq1  (record #1)
+  Description      : Short demo sequence
+  Length           : 8
+  Base counts      : A=2  C=2  G=2  T=2  N=0  other=0
+  GC content (%)   : 50.00
+  N content (%)    : 0.00
+  Complement       : TACGCATG
+  Rev. complement  : GTACGCAT
+  Motif forward    : 0 hits
+  Motif reverse    : 0 hits
+
+>seq2  (record #2)
+  Description      : Contains ambiguous N bases
+  Length           : 10
+  Base counts      : A=3  C=1  G=2  T=2  N=2  other=0
+  GC content (%)   : 30.00
+  N content (%)    : 20.00
+  Complement       : TACNNGCATT
+  Rev. complement  : TTACGNNCAT
+  Motif forward    : 0 hits
+  Motif reverse    : 0 hits
+
+>seq3  (record #3)
+  Description      : GC-rich multi-line record
+  Length           : 14
+  Base counts      : A=1  C=6  G=6  T=1  N=0  other=0
+  GC content (%)   : 85.71
+  N content (%)    : 0.00
+  Complement       : CCGGCCGGCCGGTA
+  Rev. complement  : ATGGCCGGCCGGCC
+  Motif forward    : 0 hits
+  Motif reverse    : 0 hits
+
+>seq4  (record #4)
+  Description      : Longest record with two EcoRI sites (GAATTC)
+  Length           : 24
+  Base counts      : A=8  C=3  G=5  T=8  N=0  other=0
+  GC content (%)   : 33.33
+  N content (%)    : 0.00
+  Complement       : AACTTAAGTTCTACTTAAGGTACC
+  Rev. complement  : CCATGGAATTCATCTTGAATTCAA
+  Motif forward    : 2 hits at 2, 13
+  Motif reverse    : 2 hits at 2, 13
+
+Motif positions are 0-based start positions in the forward sequence.
+Reverse-strand hits are where the reverse complement of the motif occurs.
+================================================================
